@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Elite Fitness Gym</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+  background:#0a0a0a;
+  color:#fff;
+}
+
+/* NAVBAR */
+.navbar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px 50px;
+  background:rgba(0,0,0,0.8);
+  position:fixed;
+  width:100%;
+  top:0;
+  z-index:1000;
+}
+
+.logo{
+  font-size:24px;
+  font-weight:bold;
+}
+
+.logo span{
+  color:#ffc107;
+}
+
+.nav-links{
+  display:flex;
+  gap:25px;
+  list-style:none;
+}
+
+.nav-links a{
+  color:#fff;
+  text-decoration:none;
+  transition:0.3s;
+}
+
+.nav-links a:hover{
+  color:#ffc107;
+}
+
+.btn{
+  background:#ffc107;
+  color:#000;
+  padding:10px 18px;
+  border-radius:5px;
+  text-decoration:none;
+  font-weight:bold;
+  transition:0.3s;
+}
+
+.btn:hover{
+  background:#e0a800;
+}
+
+/* HERO */
+.hero{
+  height:100vh;
+  background:linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)),
+  url('https://images.unsplash.com/photo-1599058917212-d750089bc07e') center/cover no-repeat;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  padding:20px;
+}
+
+.hero h1{
+  font-size:60px;
+  line-height:1.2;
+}
+
+.hero span{
+  color:#ffc107;
+}
+
+.hero p{
+  margin:20px 0;
+  font-size:18px;
+}
+
+/* SECTION */
+.section{
+  padding:80px 20px;
+  text-align:center;
+}
+
+.section h2{
+  font-size:32px;
+  margin-bottom:40px;
+}
+
+/* CARDS */
+.cards{
+  display:flex;
+  justify-content:center;
+  gap:20px;
+  flex-wrap:wrap;
+}
+
+.card{
+  background:#111;
+  padding:25px;
+  width:260px;
+  border-radius:10px;
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-10px);
+  box-shadow:0 5px 20px rgba(255,193,7,0.3);
+}
+
+/* PRICING */
+.pricing{
+  display:flex;
+  justify-content:center;
+  gap:20px;
+  flex-wrap:wrap;
+}
+
+.price-card{
+  background:#111;
+  padding:30px;
+  width:260px;
+  border-radius:10px;
+  transition:0.3s;
+}
+
+.price-card:hover{
+  transform:scale(1.05);
+  box-shadow:0 5px 20px rgba(255,193,7,0.3);
+}
+
+.price{
+  font-size:28px;
+  margin:15px 0;
+  color:#ffc107;
+}
+
+/* CONTACT */
+.contact{
+  background:#111;
+  padding:50px;
+  border-radius:10px;
+  max-width:600px;
+  margin:auto;
+}
+
+/* FOOTER */
+footer{
+  background:#000;
+  text-align:center;
+  padding:20px;
+  margin-top:40px;
+}
+
+/* MOBILE */
+@media(max-width:768px){
+  .nav-links{
+    display:none;
+  }
+
+  .hero h1{
+    font-size:36px;
+  }
+}
+</style>
+
+</head>
+<body>
+
+<!-- NAVBAR -->
+
+<nav class="navbar">
+  <div class="logo">ELITE <span>GYM</span></div>
+  <ul class="nav-links">
+    <li><a href="#">Home</a></li>
+    <li><a href="#">Services</a></li>
+    <li><a href="#">Pricing</a></li>
+    <li><a href="#">Contact</a></li>
+  </ul>
+  <a href="#" class="btn">Join Now</a>
+</nav>
+
+<!-- HERO -->
+
+<section class="hero">
+  <div>
+    <h1>BE STRONGER <br><span>THAN YOUR EXCUSES</span></h1>
+    <p>Transform your body with the best trainers</p>
+    <a href="#" class="btn">Get Started</a>
+  </div>
+</section>
+
+<!-- SERVICES -->
+
+<section class="section">
+  <h2>Our Services</h2>
+  <div class="cards">
+    <div class="card">💪 Modern Equipment</div>
+    <div class="card">🏋 Expert Trainers</div>
+    <div class="card">🥗 Diet Plans</div>
+    <div class="card">🧘 Yoga Classes</div>
+  </div>
+</section>
+
+<!-- PRICING -->
+
+<section class="section">
+  <h2>Pricing Plans</h2>
+  <div class="pricing">
+    <div class="price-card">
+      <h3>Basic</h3>
+      <p class="price">₹999/month</p>
+      <p>Gym Access</p>
+    </div>
+
+```
+<div class="price-card">
+  <h3>Standard</h3>
+  <p class="price">₹1499/month</p>
+  <p>Trainer + Equipment</p>
+</div>
+
+<div class="price-card">
+  <h3>Premium</h3>
+  <p class="price">₹1999/month</p>
+  <p>All Features + Diet Plan</p>
+</div>
+```
+
+  </div>
+</section>
+
+<!-- CONTACT -->
+
+<section class="section">
+  <h2>Contact Us</h2>
+  <div class="contact">
+    <p>📞 +91 9999999999</p>
+    <p>📍 Your City, India</p>
+    <br>
+    <a href="https://wa.me/919999999999" class="btn">Chat on WhatsApp</a>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Elite Fitness Gym</p>
+</footer>
+
+</body>
+</html>
